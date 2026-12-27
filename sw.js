@@ -1,5 +1,5 @@
-const CACHE = 'genesis-pwa-v3';
-const SHELL = ['/app/', '/app/index.html', '/app/app.js', '/app/styles.css', '/manifest.webmanifest', '/icon-256.png'];
+const CACHE = 'genesis-pwa-v4';
+const SHELL = ['./', './index.html', './app.js', './styles.css', './manifest.webmanifest'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });

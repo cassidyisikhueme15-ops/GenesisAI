@@ -2,13 +2,9 @@
   "name": "Genesis AI",
   "short_name": "Genesis",
   "description": "Your Genesis AI on your PC — chat, projects and PC control from your phone.",
-  "start_url": "/app/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0b0f16",
-  "theme_color": "#0b0f16",
-  "icons": [
-    { "src": "/icon-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
-  ]
+  "theme_color": "#0b0f16"
 }

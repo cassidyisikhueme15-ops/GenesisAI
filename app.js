@@ -256,5 +256,5 @@ $('mirrorBtn').addEventListener('click', async () => {
   } catch (e) { $('mirrorState').textContent = e.message; }
 });
 
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
 boot();
